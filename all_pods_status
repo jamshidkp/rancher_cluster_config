@@ -1,0 +1,62 @@
+NAMESPACE                         NAME                                                   READY   STATUS      RESTARTS         AGE
+cattle-fleet-local-system         fleet-agent-666ddcddf8-rhxkm                           1/1     Running     3 (91m ago)      8h
+cattle-fleet-system               fleet-controller-5cc66bb5f6-75xg7                      3/3     Running     15 (4h40m ago)   27h
+cattle-fleet-system               gitjob-5cff5b4bff-4kgh4                                1/1     Running     4 (4h40m ago)    27h
+cattle-fleet-system               helmops-574f89c75d-rgqgj                               1/1     Running     3 (91m ago)      9h
+cattle-provisioning-capi-system   capi-controller-manager-77f6bb9c69-kqbcc               1/1     Running     12 (84m ago)     27h
+cattle-system                     rancher-798bc597f5-f55qr                               1/1     Running     34 (79m ago)     27h
+cattle-system                     rancher-798bc597f5-p8fkl                               1/1     Running     9 (82m ago)      9h
+cattle-system                     rancher-webhook-7ff56cb48f-ccf8g                       1/1     Running     4 (5h3m ago)     27h
+cattle-system                     system-upgrade-controller-5c6c7f8b57-4xpfv             1/1     Running     5 (4h40m ago)    27h
+cert-manager                      cert-manager-77b74755d9-ggkbf                          1/1     Running     2 (91m ago)      9h
+cert-manager                      cert-manager-cainjector-65fcfd6ccf-k7z79               1/1     Running     5 (5h3m ago)     27h
+cert-manager                      cert-manager-webhook-9b4dd78-wv56n                     1/1     Running     2 (93m ago)      9h
+demo                              my-nginx-5b87d54b4c-qxvkd                              1/1     Running     3 (93m ago)      25h
+fleet-default                     rke2-machineconfig-cleanup-cronjob-29345765-2wwr7      0/1     Completed   0                10h
+kube-system                       cilium-7x8wx                                           1/1     Running     3 (5h3m ago)     28h
+kube-system                       cilium-gxv7j                                           1/1     Running     3 (4h40m ago)    30h
+kube-system                       cilium-n98bg                                           1/1     Running     3 (91m ago)      26h
+kube-system                       cilium-operator-7dfbd8f499-6lnzk                       1/1     Running     9 (89m ago)      30h
+kube-system                       cilium-operator-7dfbd8f499-dw7kg                       1/1     Running     12 (84m ago)     30h
+kube-system                       cilium-qbbbb                                           1/1     Running     3 (93m ago)      26h
+kube-system                       cilium-rcdd4                                           1/1     Running     3 (91m ago)      26h
+kube-system                       cilium-zrqjz                                           1/1     Running     2 (95m ago)      8h
+kube-system                       cloud-controller-manager-ma-01                         1/1     Running     26 (86m ago)     30h
+kube-system                       cloud-controller-manager-ma-02                         1/1     Running     21 (84m ago)     28h
+kube-system                       cloud-controller-manager-ma-04                         1/1     Running     10 (87m ago)     8h
+kube-system                       etcd-ma-01                                             1/1     Running     7                30h
+kube-system                       etcd-ma-02                                             1/1     Running     7                28h
+kube-system                       etcd-ma-04                                             1/1     Running     4                8h
+kube-system                       helm-install-rke2-cilium-gpvtx                         0/1     Completed   0                30h
+kube-system                       helm-install-rke2-coredns-dtdww                        0/1     Completed   0                30h
+kube-system                       helm-install-rke2-ingress-nginx-tmkdr                  0/1     Completed   0                30h
+kube-system                       helm-install-rke2-metrics-server-j9m9g                 0/1     Completed   0                30h
+kube-system                       helm-install-rke2-runtimeclasses-6qfvs                 0/1     Completed   0                30h
+kube-system                       helm-install-rke2-snapshot-controller-4jj5d            0/1     Completed   2                30h
+kube-system                       helm-install-rke2-snapshot-controller-crd-fcw55        0/1     Completed   0                30h
+kube-system                       kube-apiserver-ma-01                                   1/1     Running     9 (89m ago)      9h
+kube-system                       kube-apiserver-ma-02                                   1/1     Running     11 (5h3m ago)    28h
+kube-system                       kube-apiserver-ma-04                                   1/1     Running     3                8h
+kube-system                       kube-controller-manager-ma-01                          1/1     Running     23 (86m ago)     30h
+kube-system                       kube-controller-manager-ma-02                          1/1     Running     22 (84m ago)     28h
+kube-system                       kube-controller-manager-ma-04                          1/1     Running     10 (87m ago)     8h
+kube-system                       kube-proxy-ma-01                                       1/1     Running     0                93m
+kube-system                       kube-proxy-ma-02                                       1/1     Running     0                94m
+kube-system                       kube-proxy-ma-04                                       1/1     Running     0                93m
+kube-system                       kube-proxy-wo-01                                       1/1     Running     0                90m
+kube-system                       kube-proxy-wo-02                                       1/1     Running     0                90m
+kube-system                       kube-proxy-wo-03                                       1/1     Running     0                92m
+kube-system                       kube-scheduler-ma-01                                   1/1     Running     10 (86m ago)     30h
+kube-system                       kube-scheduler-ma-02                                   1/1     Running     7 (84m ago)      28h
+kube-system                       kube-scheduler-ma-04                                   1/1     Running     3 (87m ago)      8h
+kube-system                       rke2-coredns-rke2-coredns-6464f98784-5nlwq             1/1     Running     3 (4h40m ago)    30h
+kube-system                       rke2-coredns-rke2-coredns-6464f98784-wkg5n             1/1     Running     3 (5h3m ago)     28h
+kube-system                       rke2-coredns-rke2-coredns-autoscaler-67bb49dff-bx7cq   1/1     Running     3 (4h40m ago)    30h
+kube-system                       rke2-ingress-nginx-controller-b74mc                    1/1     Running     3 (93m ago)      26h
+kube-system                       rke2-ingress-nginx-controller-gbmbj                    1/1     Running     4 (91m ago)      26h
+kube-system                       rke2-ingress-nginx-controller-k78rl                    1/1     Running     4 (86m ago)      26h
+kube-system                       rke2-ingress-nginx-controller-l77k5                    1/1     Running     5 (85m ago)      30h
+kube-system                       rke2-ingress-nginx-controller-wk275                    1/1     Running     6 (89m ago)      28h
+kube-system                       rke2-ingress-nginx-controller-xqh86                    1/1     Running     3 (88m ago)      8h
+kube-system                       rke2-metrics-server-75d485c65b-hft94                   1/1     Running     4 (86m ago)      30h
+kube-system                       rke2-snapshot-controller-696989ffdd-tf8hh              1/1     Running     10 (84m ago)     30h

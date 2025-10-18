@@ -1,0 +1,6 @@
+tls-san:
+  - rancher.lab.local
+  - 192.168.0.100
+
+cni:
+  - cilium

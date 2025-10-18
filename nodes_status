@@ -1,0 +1,7 @@
+NAME    STATUS   ROLES                       AGE   VERSION
+ma-01   Ready    control-plane,etcd,master   30h   v1.33.5+rke2r1
+ma-02   Ready    control-plane,etcd,master   28h   v1.33.5+rke2r1
+ma-04   Ready    control-plane,etcd,master   8h    v1.33.5+rke2r1
+wo-01   Ready    <none>                      26h   v1.33.5+rke2r1
+wo-02   Ready    <none>                      26h   v1.33.5+rke2r1
+wo-03   Ready    <none>                      26h   v1.33.5+rke2r1
